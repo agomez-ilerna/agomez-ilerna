@@ -1,16 +1,22 @@
 ## Hi there 👋
 
-<!--
-**agomez-ilerna/agomez-ilerna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 ¡Hola! Soy Aimar Gómez
 
-Here are some ideas to get you started:
+🎮 Estudiante apasionado por el **desarrollo de videojuegos** y la **narrativa interactiva**.  
+Me interesa crear mundos con historias que conecten emocionalmente con los jugadores.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧠 Sobre mí
+- 💡 Me encanta el **diseño narrativo** y la escritura de guiones.
+- 🛠️ Aprendiendo **HTML, CSS, JavaScript**.
+- 📘 Estoy construyendo mi portafolio para entrar en una escuela de videojuegos.
+
+---
+
+### 📂 Proyectos destacados
+🔹 [ProbandoProbando](https://github.com/agomez-ilerna/ProbandoProbando) — Mi primera página publicada con GitHub Pages 
+
+---
+
+> 🕹️ *“Cada historia que imagino puede convertirse en un juego.”*
